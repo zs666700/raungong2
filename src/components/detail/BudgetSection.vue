@@ -504,4 +504,63 @@ function removeItem(index: number) {
 .funding-item {
   color: var(--ink-soft);
 }
+.totals {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+}
+
+.total {
+  border-right-color: var(--rule);
+}
+
+.total--planned {
+  background: var(--accent-soft);
+}
+
+.label {
+  color: var(--muted);
+}
+
+.value {
+  color: var(--ink);
+}
+
+.total-input {
+  color: var(--accent-deep);
+}
+
+.over-note {
+  border-color: rgba(168, 117, 32, 0.25);
+  border-left-color: var(--amber);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.under-note {
+  border-color: rgba(43, 141, 109, 0.25);
+  border-left-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.foot-label,
+.foot-value {
+  border-top-color: var(--rule-strong);
+}
+
+.foot-value {
+  color: var(--accent-deep);
+}
+
+.funding {
+  border-top-color: var(--rule);
+}
+
+.funding-label {
+  color: var(--muted);
+}
+
+.funding-item {
+  color: var(--ink-soft);
+}
 </style>

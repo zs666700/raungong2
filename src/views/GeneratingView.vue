@@ -1240,4 +1240,187 @@ onBeforeUnmount(() => {
     width: 54px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.gen-head {
+  border-bottom: 1px solid var(--rule);
+}
+
+.gen-title {
+  color: var(--ink);
+}
+
+.gen-sub {
+  color: var(--muted);
+}
+
+.figure {
+  background: linear-gradient(100deg, var(--accent-deep), var(--accent) 60%, var(--magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.pct {
+  color: var(--muted);
+}
+
+.track {
+  background: #e3f3f0;
+}
+
+.fill {
+  background: linear-gradient(90deg, var(--accent-deep), var(--accent));
+  box-shadow: none;
+}
+
+.stage-message {
+  color: var(--ink-soft);
+}
+
+.done-mark {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.runner-meta,
+.task-no {
+  color: var(--faint);
+}
+
+.steps {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(150deg, rgba(57, 197, 187, 0.04), transparent 52%),
+    #ffffff;
+  box-shadow: 0 10px 28px rgba(10, 86, 82, 0.06);
+}
+
+.step-dot {
+  border-color: var(--rule-strong);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.step--active .step-dot {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(26, 167, 157, 0.2);
+}
+
+.step--done .step-dot {
+  border-color: var(--green);
+  background: var(--green);
+  color: #ffffff;
+}
+
+.step--error .step-dot {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.step-text strong {
+  color: var(--ink);
+}
+
+.step-text small {
+  color: var(--muted);
+}
+
+.step--active .step-text strong,
+.step--done .step-text strong {
+  color: var(--ink);
+}
+
+.step::before {
+  background: var(--rule);
+}
+
+.step--done::before {
+  background: #bde6d9;
+}
+
+.cheer-mascot {
+  filter: drop-shadow(0 10px 16px rgba(10, 86, 82, 0.12));
+}
+
+.kitty-bubble {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--accent-deep);
+  box-shadow: 0 6px 16px rgba(10, 86, 82, 0.06);
+}
+
+.outcome {
+  border-color: var(--rule);
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgba(10, 86, 82, 0.08);
+}
+
+.outcome-mark {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.outcome-mark--failed {
+  border-color: rgba(194, 62, 82, 0.25);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.outcome-mark--missing {
+  border-color: rgba(168, 117, 32, 0.25);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.outcome-title {
+  color: var(--ink);
+}
+
+.outcome-text {
+  color: var(--muted);
+}
+
+.outcome-code {
+  color: var(--faint);
+}
+
+.scope {
+  border-color: var(--rule);
+  background: #ffffff;
+  box-shadow: 0 8px 22px rgba(10, 86, 82, 0.05);
+}
+
+.scope-label {
+  color: var(--muted);
+}
+
+.scope-list li {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+}
+
+.scope-list .no {
+  color: var(--accent-deep);
+}
+
+.scope-list .name {
+  color: var(--ink);
+}
+
+.scope-list .desc {
+  color: var(--faint);
+}
+
+.gen-foot {
+  color: var(--muted);
+}
+
+.gen-foot a {
+  color: var(--accent-deep);
+}
 </style>

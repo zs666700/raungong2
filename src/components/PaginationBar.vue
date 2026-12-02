@@ -233,4 +233,37 @@ function changeSize(event: Event) {
   font-size: 12px;
   font-weight: 600;
 }
+.pager {
+  border-top-color: var(--rule);
+}
+
+.pager-meta {
+  color: var(--muted);
+}
+
+.pager-meta strong {
+  color: var(--accent-deep);
+}
+
+.select--sm {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--ink-soft);
+}
+
+.step {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.step:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.step-page {
+  color: var(--accent-deep);
+}
 </style>

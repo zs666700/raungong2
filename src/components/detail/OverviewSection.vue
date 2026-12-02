@@ -276,4 +276,30 @@ defineProps<{
   border-radius: 3px;
   background: rgba(4, 15, 21, 0.6);
 }
+.background {
+  border-color: var(--rule);
+  border-left-color: var(--accent);
+  background: var(--pink-soft);
+}
+
+.block-label {
+  color: var(--muted);
+}
+
+.numbered li::before {
+  color: var(--accent-deep);
+}
+
+.ov-block {
+  border-top-color: var(--rule);
+}
+
+.ov-block li {
+  color: var(--ink-soft);
+}
+
+.edit-fields .field {
+  border-color: var(--rule);
+  background: #ffffff;
+}
 </style>

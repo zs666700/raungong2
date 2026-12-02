@@ -1,34 +1,34 @@
-/* Element Plus 主题覆盖：初音未来电子舞台 */
+/* Element Plus 主题覆盖：初音未来 · 白色舞台 */
 
 :root {
-  --el-color-primary: #39c5bb;
-  --el-color-primary-light-3: #5edbd2;
-  --el-color-primary-light-5: #86e8e1;
-  --el-color-primary-light-7: #b3f3ee;
-  --el-color-primary-light-8: #ccf8f4;
-  --el-color-primary-light-9: #e6fcf9;
-  --el-color-primary-dark-2: #23a39a;
+  --el-color-primary: #1aa79d;
+  --el-color-primary-light-3: #48bfb5;
+  --el-color-primary-light-5: #7bd3cb;
+  --el-color-primary-light-7: #a7e4df;
+  --el-color-primary-light-8: #c4eeea;
+  --el-color-primary-light-9: #e2f7f4;
+  --el-color-primary-dark-2: #0d7f78;
 
-  --el-text-color-primary: #e9fffc;
-  --el-text-color-regular: #b6dde0;
-  --el-text-color-secondary: #7fa4ae;
-  --el-text-color-placeholder: #587a84;
-  --el-text-color-disabled: #3f5a63;
+  --el-text-color-primary: #0c2832;
+  --el-text-color-regular: #2d4b55;
+  --el-text-color-secondary: #5f7d86;
+  --el-text-color-placeholder: #8ba6ad;
+  --el-text-color-disabled: #b5c9cd;
 
-  --el-border-color: #173a44;
-  --el-border-color-light: #102a33;
-  --el-border-color-lighter: #0d232b;
-  --el-border-color-extra-light: #0a1b22;
-  --el-border-color-hover: #2b6570;
+  --el-border-color: #d3e8e5;
+  --el-border-color-light: #e1f0ee;
+  --el-border-color-lighter: #edf7f5;
+  --el-border-color-extra-light: #f4fbf9;
+  --el-border-color-hover: #9fcfc9;
 
-  --el-bg-color: #071b23;
-  --el-bg-color-page: #040f15;
-  --el-bg-color-overlay: #071b23;
-  --el-fill-color-blank: #061821;
-  --el-fill-color: #061821;
-  --el-fill-color-light: #08202a;
-  --el-fill-color-lighter: #0a2530;
-  --el-fill-color-dark: #0b2a35;
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f7fbfa;
+  --el-bg-color-overlay: #ffffff;
+  --el-fill-color-blank: #ffffff;
+  --el-fill-color: #f2fcf9;
+  --el-fill-color-light: #f7fdfc;
+  --el-fill-color-lighter: #fbfefd;
+  --el-fill-color-dark: #e7f7f4;
 
   --el-font-family: var(--font-sans);
   --el-font-size-base: 13px;
@@ -36,41 +36,41 @@
   --el-border-radius-small: 2px;
   --el-border-radius-round: 4px;
 
-  --el-box-shadow-light: 0 14px 34px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(57, 197, 187, 0.12);
-  --el-box-shadow: 0 22px 52px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(57, 197, 187, 0.16);
-  --el-box-shadow-dark: 0 30px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(57, 197, 187, 0.2);
+  --el-box-shadow-light: 0 14px 34px rgba(10, 86, 82, 0.1), 0 0 0 1px rgba(15, 111, 106, 0.06);
+  --el-box-shadow: 0 22px 52px rgba(10, 86, 82, 0.12), 0 0 0 1px rgba(15, 111, 106, 0.08);
+  --el-box-shadow-dark: 0 30px 80px rgba(8, 60, 58, 0.18), 0 0 0 1px rgba(15, 111, 106, 0.1);
 
-  --el-datepicker-text-color: #e9fffc;
-  --el-datepicker-off-text-color: #3f5a63;
-  --el-datepicker-header-text-color: #b6dde0;
-  --el-datepicker-icon-color: #7fa4ae;
-  --el-datepicker-border-color: #173a44;
-  --el-datepicker-inner-border-color: #102a33;
-  --el-datepicker-inrange-bg-color: rgba(57, 197, 187, 0.16);
-  --el-datepicker-inrange-hover-bg-color: rgba(57, 197, 187, 0.24);
-  --el-datepicker-active-color: #39c5bb;
-  --el-datepicker-hover-text-color: #6ef7ea;
+  --el-datepicker-text-color: #0c2832;
+  --el-datepicker-off-text-color: #b5c9cd;
+  --el-datepicker-header-text-color: #2d4b55;
+  --el-datepicker-icon-color: #5f7d86;
+  --el-datepicker-border-color: #d3e8e5;
+  --el-datepicker-inner-border-color: #edf7f5;
+  --el-datepicker-inrange-bg-color: #e2f7f4;
+  --el-datepicker-inrange-hover-bg-color: #d1f1ec;
+  --el-datepicker-active-color: #1aa79d;
+  --el-datepicker-hover-text-color: #0d7f78;
 }
 
 .el-popper.is-light {
-  border-color: var(--rule-strong);
+  border-color: var(--rule);
   border-radius: 4px;
-  background: var(--paper-0);
+  background: #ffffff;
   box-shadow: var(--shadow-soft);
 }
 
 .el-input__wrapper {
   border-radius: 3px;
   box-shadow: 0 0 0 1px var(--rule-strong) inset;
-  background: rgba(4, 15, 21, 0.72);
+  background: #ffffff;
 }
 
 .el-input__wrapper:hover {
-  box-shadow: 0 0 0 1px rgba(110, 247, 234, 0.5) inset;
+  box-shadow: 0 0 0 1px var(--accent) inset;
 }
 
 .el-input__wrapper.is-focus {
-  box-shadow: 0 0 0 1px var(--cyan) inset, 0 0 16px rgba(57, 197, 187, 0.14);
+  box-shadow: 0 0 0 1px var(--accent) inset, 0 0 0 3px rgba(26, 167, 157, 0.1);
 }
 
 .el-input__inner {
@@ -101,22 +101,22 @@
 
 .paper-popper.el-popper {
   border: 1px solid var(--rule-strong);
-  border-radius: 4px;
-  background: var(--paper-0);
+  border-radius: 6px;
+  background: #ffffff;
   box-shadow: var(--shadow-pop);
   font-family: var(--font-sans);
   overflow: hidden;
 }
 
 .paper-popper .el-picker-panel {
-  border-radius: 4px;
-  background: var(--paper-0);
+  border-radius: 6px;
+  background: #ffffff;
   color: var(--ink);
 }
 
 .paper-popper .el-picker-panel__sidebar {
   border-right: 1px solid var(--rule);
-  background: var(--paper-2);
+  background: var(--pink-soft);
 }
 
 .paper-popper .el-picker-panel__shortcut {
@@ -125,7 +125,7 @@
 }
 
 .paper-popper .el-picker-panel__shortcut:hover {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .paper-popper .el-date-picker__header-label {
@@ -147,23 +147,23 @@
 }
 
 .paper-popper .el-date-table td.available:hover {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .paper-popper .el-date-table td.today .el-date-table-cell__text {
-  color: var(--cyan);
+  color: var(--accent-deep);
   font-weight: 700;
 }
 
 .paper-popper .el-date-table td.current:not(.disabled) .el-date-table-cell__text {
   background: var(--accent);
-  color: #03151a;
+  color: #ffffff;
   font-weight: 700;
 }
 
 .paper-popper .el-time-panel {
   border-color: var(--rule);
-  background: var(--paper-0);
+  background: #ffffff;
 }
 
 .paper-popper .el-time-panel__footer {
@@ -171,11 +171,11 @@
 }
 
 .paper-popper .el-time-spinner__item.active:not(.disabled) {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .paper-popper .el-button--text {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .paper-popper .el-button--text:hover {
@@ -189,10 +189,9 @@
   min-width: auto;
   padding: 11px 16px;
   border: 1px solid var(--rule-strong);
-  border-radius: 3px;
-  background: rgba(7, 27, 35, 0.96);
-  box-shadow: 0 0 26px rgba(57, 197, 187, 0.16), 0 18px 40px rgba(0, 0, 0, 0.45);
-  backdrop-filter: blur(8px);
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(10, 86, 82, 0.14);
 }
 
 .el-message .el-message__content {
@@ -203,11 +202,11 @@
 
 .el-message .el-message__icon,
 .el-message .el-message__closeBtn {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .el-message--success {
-  border-color: rgba(92, 225, 185, 0.4);
+  border-color: rgba(43, 141, 109, 0.35);
 }
 
 .el-message--success .el-message__icon {
@@ -215,7 +214,7 @@
 }
 
 .el-message--error {
-  border-color: rgba(255, 92, 122, 0.45);
+  border-color: rgba(194, 62, 82, 0.35);
 }
 
 .el-message--error .el-message__icon {
@@ -223,7 +222,7 @@
 }
 
 .el-message--warning {
-  border-color: rgba(255, 200, 87, 0.4);
+  border-color: rgba(168, 117, 32, 0.35);
 }
 
 .el-message--warning .el-message__icon {
@@ -232,8 +231,8 @@
 
 /* 弹窗 */
 .el-overlay {
-  background: rgba(1, 8, 11, 0.7);
-  backdrop-filter: blur(4px);
+  background: rgba(12, 40, 50, 0.32);
+  backdrop-filter: blur(3px);
 }
 
 .el-message-box.paper-dialog {
@@ -241,7 +240,7 @@
   padding: 26px 26px 20px;
   border: 1px solid var(--rule-strong);
   border-radius: 6px;
-  background: var(--paper-0);
+  background: #ffffff;
   box-shadow: var(--shadow-pop);
 }
 
@@ -250,7 +249,7 @@
 }
 
 .el-message-box.paper-dialog .el-message-box__title {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 20px;
   font-weight: 700;
   color: var(--ink);
@@ -279,7 +278,7 @@
 .el-message-box.paper-dialog .el-button--primary {
   border-color: var(--accent);
   background: var(--accent);
-  color: #03151a;
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -292,16 +291,16 @@
 .el-select__wrapper {
   min-height: 42px;
   border-radius: 3px;
-  background: rgba(4, 15, 21, 0.72);
+  background: #ffffff;
   box-shadow: 0 0 0 1px var(--rule-strong) inset;
 }
 
 .el-select__wrapper.is-focused {
-  box-shadow: 0 0 0 1px var(--cyan) inset;
+  box-shadow: 0 0 0 1px var(--accent) inset;
 }
 
 .el-select-dropdown__item.is-selected {
-  color: var(--cyan);
+  color: var(--accent-deep);
 }
 
 .el-select-dropdown__item.is-hovering {
@@ -310,5 +309,5 @@
 
 .el-popper__arrow::before {
   border-color: var(--rule-strong) !important;
-  background: var(--paper-0) !important;
+  background: #ffffff !important;
 }

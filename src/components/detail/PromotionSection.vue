@@ -493,4 +493,39 @@ function displayPublish(value: string | null | undefined): string {
   font-family: var(--font-mono);
   font-size: 10px;
 }
+.slogan {
+  border-bottom-color: var(--rule-strong);
+  color: var(--ink);
+}
+
+.copy-card {
+  border-color: var(--rule);
+  border-left-color: var(--accent);
+  background: var(--pink-soft);
+}
+
+.copy-btn {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.copy-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.tag {
+  border-color: var(--rule);
+  color: var(--muted);
+}
+
+.poster-field {
+  border-left-color: var(--rule-strong);
+}
+
+.publish {
+  color: var(--muted);
+}
 </style>

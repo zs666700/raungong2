@@ -24,6 +24,22 @@
 - 智能体超时、重试 1 次、规则降级
 - LangGraph + DeepSeek + BM25 RAG 真实生成
 
+## 界面预览
+
+当前前端采用「初音未来 · 白色舞台」浅色主题：白色卡片、浅薄荷网格、电子青绿与品红点缀，保留 01 编号、双马尾角色与切角面板。
+
+| 登录 | 工作台 |
+| --- | --- |
+| ![登录](docs/screenshots/white-login.jpg) | ![工作台](docs/screenshots/white-list.jpg) |
+
+| 方案详情 | 打印预览 |
+| --- | --- |
+| ![方案详情](docs/screenshots/white-detail.jpg) | ![打印预览](docs/screenshots/white-print.jpg) |
+
+<p align="center"><img src="docs/screenshots/white-mobile-login.jpg" alt="移动端登录" width="280" /></p>
+
+> 角色为项目内原创 SVG 插画，参考初音未来的双马尾、耳机与 01 编号做同人风格装饰；初音未来及相关名称版权归 Crypton Future Media 所有，仅用于非商业演示。
+
 ## 仓库结构
 
 ```text

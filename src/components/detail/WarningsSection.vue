@@ -147,4 +147,19 @@ defineProps<{
   border-top: 1px solid var(--rule);
   color: var(--faint);
 }
+.warning-list li {
+  border-color: rgba(168, 117, 32, 0.25);
+  border-left-color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.assumption-list li {
+  border-bottom-color: var(--rule);
+  color: var(--ink-soft);
+}
+
+.foot-note {
+  border-top-color: var(--rule);
+  color: var(--muted);
+}
 </style>

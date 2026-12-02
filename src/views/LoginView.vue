@@ -1450,4 +1450,175 @@ async function submit() {
     font-size: 24px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.login {
+  background: #f7fbfa;
+}
+
+.login-art {
+  background-color: #eef8f6;
+  background-image:
+    radial-gradient(700px 520px at 76% 18%, rgba(57, 197, 187, 0.16), transparent 64%),
+    linear-gradient(rgba(15, 111, 106, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 106, 0.05) 1px, transparent 1px);
+  background-size: auto, 38px 38px, 38px 38px;
+}
+
+.art-frame {
+  border: 1px solid #ffffff;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 20px 50px rgba(10, 86, 82, 0.12);
+}
+
+.art-frame::before {
+  background: var(--magenta);
+  box-shadow: none;
+}
+
+.art-watermark {
+  -webkit-text-stroke: 1px rgba(15, 111, 106, 0.1);
+}
+
+.art-badge {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.art-title {
+  color: var(--ink);
+}
+
+.art-title .accent {
+  background: linear-gradient(100deg, var(--accent-deep), var(--accent) 60%, var(--magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.art-lede {
+  color: var(--muted);
+}
+
+.art-list li {
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--accent);
+  background: #ffffff;
+}
+
+.art-list .no {
+  border-color: var(--rule-strong);
+  color: var(--accent-deep);
+}
+
+.art-list .what {
+  color: var(--ink);
+}
+
+.art-mascot {
+  filter: drop-shadow(0 14px 24px rgba(10, 86, 82, 0.14));
+}
+
+.mascot-tag {
+  border-color: var(--magenta);
+  background: #ffffff;
+  color: var(--magenta);
+}
+
+.art-foot {
+  color: var(--muted);
+}
+
+.login-panel {
+  background: transparent;
+}
+
+.status {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.panel-inner {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(150deg, rgba(57, 197, 187, 0.06), transparent 46%),
+    #ffffff;
+  box-shadow: 0 24px 60px rgba(10, 86, 82, 0.14);
+}
+
+.panel-mark {
+  color: var(--accent);
+  opacity: 0.75;
+}
+
+.panel-title {
+  color: var(--ink);
+}
+
+.panel-sub {
+  color: var(--muted);
+}
+
+.mode-tabs {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+}
+
+.mode-tab {
+  color: var(--muted);
+}
+
+.mode-tab.is-active {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(26, 167, 157, 0.2);
+}
+
+.login-form .input {
+  background: #ffffff;
+}
+
+.server-error {
+  border-color: rgba(194, 62, 82, 0.25);
+  border-left: 2px solid var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.expired-note {
+  border-color: rgba(168, 117, 32, 0.25);
+  border-left: 2px solid var(--amber);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.form-note,
+.panel-foot {
+  color: var(--muted);
+}
+
+.link-btn {
+  color: var(--accent-deep);
+}
+
+@media (max-width: 960px) {
+  .login {
+    background: #f7fbfa;
+  }
+
+  .login-art {
+    border-bottom: 1px solid var(--rule);
+    background-color: #eef8f6;
+  }
+
+  .art-frame {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .panel-inner {
+    background: #ffffff;
+  }
+}
 </style>

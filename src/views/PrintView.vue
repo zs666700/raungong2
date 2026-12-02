@@ -685,4 +685,35 @@ onMounted(() => {
     padding-right: 64px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.print-page {
+  background-color: #f7fbfa;
+  background-image:
+    linear-gradient(rgba(15, 111, 106, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 106, 0.04) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+.print-toolbar {
+  border-bottom: 1px solid var(--rule);
+  background-color: #ffffff;
+}
+
+.back-link {
+  color: var(--accent-deep);
+}
+
+.toolbar-note,
+.toolbar-hint {
+  color: var(--muted);
+}
+
+.print-document {
+  border: 1px solid var(--rule);
+  box-shadow: 0 20px 50px rgba(10, 86, 82, 0.12);
+}
+
+.doc-mark {
+  color: var(--accent);
+}
 </style>

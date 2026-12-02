@@ -1608,4 +1608,189 @@ onBeforeRouteLeave(async () => {
     border-radius: 3px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.crumbs {
+  color: var(--muted);
+}
+
+.crumb-link:hover {
+  color: var(--accent-deep);
+}
+
+.version {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.plan-title {
+  color: var(--ink);
+}
+
+.plan-lede {
+  color: var(--muted);
+}
+
+.meta-strip {
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  box-shadow: 0 8px 22px rgba(10, 86, 82, 0.05);
+}
+
+.meta-strip > div {
+  border-right: 1px solid var(--rule);
+}
+
+.meta-strip dt {
+  color: var(--muted);
+}
+
+.meta-strip dd {
+  color: var(--ink-soft);
+}
+
+.degraded-note {
+  border-color: rgba(168, 117, 32, 0.25);
+  border-left: 2px solid var(--amber);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.section-nav {
+  border-color: var(--rule);
+  background: #ffffff;
+  box-shadow: 0 8px 22px rgba(10, 86, 82, 0.05);
+}
+
+.nav-label {
+  color: var(--muted);
+}
+
+.nav-item {
+  border-color: transparent;
+  color: var(--ink-soft);
+}
+
+.nav-item:hover {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+  color: var(--ink);
+}
+
+.nav-item.is-active {
+  border-color: var(--accent);
+  background: linear-gradient(100deg, var(--accent), #5be0d4);
+  color: #03211f;
+  box-shadow: 0 5px 14px rgba(26, 167, 157, 0.16);
+}
+
+.nav-no {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.nav-item.is-active .nav-no {
+  border-color: rgba(3, 33, 31, 0.25);
+  background: rgba(3, 33, 31, 0.08);
+  color: #03211f;
+}
+
+.nav-count {
+  color: var(--faint);
+}
+
+.nav-item.is-active .nav-count {
+  color: rgba(3, 33, 31, 0.62);
+}
+
+.has-alert .nav-count {
+  color: var(--amber);
+}
+
+.nav-foot {
+  border-top: 1px solid var(--rule);
+}
+
+.nav-foot p {
+  color: var(--muted);
+}
+
+.nav-foot span {
+  color: var(--ink-soft);
+}
+
+.panel {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(135deg, rgba(57, 197, 187, 0.03), transparent 44%),
+    #ffffff;
+  box-shadow: 0 14px 34px rgba(10, 86, 82, 0.08);
+}
+
+.panel-head {
+  border-bottom: 1px solid var(--rule);
+}
+
+.panel-title {
+  color: var(--ink);
+}
+
+.panel-desc {
+  color: var(--muted);
+}
+
+.dirty-flag {
+  color: var(--faint);
+}
+
+.dirty-flag.is-dirty {
+  color: var(--amber);
+}
+
+.save-error {
+  border-color: rgba(194, 62, 82, 0.25);
+  border-left: 2px solid var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.edit-hint {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+.detail-skeleton .skeleton-line {
+  background: linear-gradient(90deg, #eef8f6 0%, #ffffff 45%, #eef8f6 90%);
+}
+
+.content-state {
+  border-color: var(--rule-strong);
+  background: #ffffff;
+  box-shadow: 0 8px 22px rgba(10, 86, 82, 0.05);
+}
+
+.state-title {
+  color: var(--ink);
+}
+
+.state-text {
+  color: var(--muted);
+}
+
+@media (max-width: 1240px) {
+  .nav-item {
+    border-color: var(--rule);
+  }
+
+  .nav-item.is-active {
+    border-color: var(--accent);
+    background: var(--accent);
+  }
+
+  .nav-item.is-active .nav-no {
+    border-color: transparent;
+    background: rgba(3, 33, 31, 0.1);
+  }
+}
 </style>

@@ -514,4 +514,47 @@ const levelOptions: Array<{ value: RiskItem["level"]; label: string }> = [
 .risk-grid p {
   color: var(--ink-soft);
 }
+.summary {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+}
+
+.risk {
+  border-color: var(--rule);
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(10, 86, 82, 0.04);
+}
+
+.risk--critical,
+.risk--high {
+  border-left-color: var(--danger);
+}
+
+.risk--medium {
+  border-left-color: var(--amber);
+}
+
+.risk--low {
+  border-left-color: var(--green);
+}
+
+.level {
+  background: transparent;
+}
+
+.desc {
+  color: var(--ink-soft);
+}
+
+.risk-grid {
+  border-top-color: var(--rule);
+}
+
+.risk-grid h4 {
+  color: var(--muted);
+}
+
+.risk-grid p {
+  color: var(--ink-soft);
+}
 </style>

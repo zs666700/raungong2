@@ -1557,4 +1557,173 @@ onMounted(() => {
     right: 12px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.page-head {
+  border-bottom: 1px solid var(--rule);
+}
+
+.page-sub {
+  color: var(--muted);
+}
+
+.back-link {
+  color: var(--accent-deep);
+}
+
+.block {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(135deg, rgba(57, 197, 187, 0.04), transparent 46%),
+    #ffffff;
+  box-shadow: 0 10px 28px rgba(10, 86, 82, 0.06);
+}
+
+.block:last-of-type {
+  border: 1px solid var(--rule);
+}
+
+.block-no {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.block-head h2 {
+  color: var(--ink);
+}
+
+.block-head p {
+  color: var(--muted);
+}
+
+.type-option {
+  border-color: var(--rule);
+  background: #ffffff;
+}
+
+.type-option:hover {
+  border-color: var(--rule-strong);
+  background: var(--pink-soft);
+}
+
+.type-option.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 6px 16px rgba(26, 167, 157, 0.1);
+}
+
+.type-option.is-selected::after {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.type-label {
+  color: var(--ink);
+}
+
+.type-en {
+  color: var(--faint);
+}
+
+.tone-option {
+  border-color: var(--rule);
+  background: #ffffff;
+}
+
+.tone-option:hover {
+  border-color: var(--rule-strong);
+  background: var(--pink-soft);
+}
+
+.tone-option.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.tone-mark {
+  border-color: var(--rule-strong);
+}
+
+.tone-option.is-selected .tone-mark {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: none;
+}
+
+.tone-text strong {
+  color: var(--ink);
+}
+
+.tone-text small {
+  color: var(--muted);
+}
+
+.goal-no {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.add-goal {
+  color: var(--accent-deep);
+}
+
+.sheet-foot p {
+  color: var(--muted);
+}
+
+.aside-card {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(150deg, rgba(57, 197, 187, 0.07), transparent 46%),
+    #ffffff;
+  box-shadow: 0 18px 44px rgba(10, 86, 82, 0.12);
+}
+
+.aside-mark {
+  color: var(--accent);
+  opacity: 0.7;
+}
+
+.per-person {
+  border-color: var(--rule);
+  border-left: 2px solid var(--accent);
+  background: var(--pink-soft);
+}
+
+.pp-label {
+  color: var(--muted);
+}
+
+.pp-value {
+  color: var(--accent-deep);
+  text-shadow: none;
+}
+
+.pp-note {
+  color: var(--faint);
+}
+
+.summary-list > div {
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.summary-list dt {
+  color: var(--muted);
+}
+
+.summary-list dd {
+  color: var(--ink-soft);
+}
+
+.submit-error {
+  border-color: rgba(194, 62, 82, 0.25);
+  border-left: 2px solid var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.aside-note {
+  color: var(--muted);
+}
 </style>

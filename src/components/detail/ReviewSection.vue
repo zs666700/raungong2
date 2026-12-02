@@ -549,4 +549,52 @@ function removeKpi(index: number) {
   border-bottom-color: var(--rule);
   color: var(--ink-soft);
 }
+.template-preview {
+  border-color: var(--rule);
+  border-left-color: var(--accent);
+  background: var(--pink-soft);
+}
+
+.check-item {
+  border-bottom-color: var(--rule);
+}
+
+.box {
+  border-color: var(--rule-strong);
+}
+
+.check-text {
+  color: var(--ink-soft);
+}
+
+.md-preview :deep(h1),
+.md-preview :deep(h2) {
+  color: var(--ink);
+}
+
+.md-preview :deep(p),
+.md-preview :deep(li) {
+  color: var(--ink-soft);
+}
+
+.md-preview :deep(strong) {
+  color: var(--ink);
+}
+
+.md-preview :deep(code),
+.md-preview :deep(pre) {
+  background: var(--paper-2);
+  color: var(--accent-deep);
+}
+
+.md-preview :deep(.md-table th) {
+  background: #eefaf8;
+  border-bottom-color: var(--rule);
+  color: var(--muted);
+}
+
+.md-preview :deep(.md-table td) {
+  border-bottom-color: var(--rule);
+  color: var(--ink-soft);
+}
 </style>

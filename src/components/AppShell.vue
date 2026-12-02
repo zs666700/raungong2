@@ -671,4 +671,146 @@ function logout() {
     padding: 26px 18px 60px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.app-sidebar {
+  border-right: 1px solid var(--rule);
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(15, 111, 106, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 106, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.sidebar-head {
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-label {
+  color: var(--muted);
+}
+
+.nav-line {
+  background: var(--accent);
+  box-shadow: none;
+}
+
+.nav-item {
+  color: var(--ink-soft);
+}
+
+.nav-item .idx {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.nav-item:hover {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+  color: var(--ink);
+}
+
+.nav-item.is-active {
+  border-color: var(--accent);
+  background: linear-gradient(100deg, var(--accent), #5be0d4);
+  color: #03211f;
+  box-shadow: 0 8px 18px rgba(26, 167, 157, 0.18);
+}
+
+.nav-item.is-active .idx {
+  border-color: rgba(3, 33, 31, 0.25);
+  background: rgba(3, 33, 31, 0.08);
+  color: #03211f;
+}
+
+.nav-item.is-active .nav-hint {
+  color: rgba(3, 33, 31, 0.62);
+}
+
+.service {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.service:hover {
+  border-color: var(--rule-strong);
+  color: var(--ink);
+}
+
+.service-meta {
+  color: var(--faint);
+}
+
+.user {
+  border-top: 1px solid var(--rule);
+}
+
+.avatar {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  box-shadow: none;
+}
+
+.user-text strong {
+  color: var(--ink);
+}
+
+.user-text small,
+.colophon {
+  color: var(--faint);
+}
+
+.logout {
+  color: var(--muted);
+}
+
+.logout:hover {
+  border-color: var(--rule-strong);
+  background: var(--pink-soft);
+  color: var(--accent-deep);
+}
+
+.corner-mascot {
+  opacity: 0.9;
+  filter: drop-shadow(0 12px 24px rgba(10, 86, 82, 0.16));
+}
+
+.mobile-bar {
+  border-bottom: 1px solid var(--rule);
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(15, 111, 106, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 106, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.mobile-link {
+  color: var(--ink-soft);
+}
+
+.mobile-link.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 5px 12px rgba(26, 167, 157, 0.18);
+}
+
+.mobile-user {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  box-shadow: none;
+}
+
+@media (max-width: 900px) {
+  .corner-mascot {
+    display: none;
+  }
+
+  .main {
+    padding-bottom: 60px;
+  }
+}
 </style>

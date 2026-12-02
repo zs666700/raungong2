@@ -1245,6 +1245,255 @@ body {
   border-radius: 2px;
 }
 
+/* ==================== 初音未来 · 白色舞台 ==================== */
+
+body {
+  background-color: #f7fbfa;
+  background-image:
+    radial-gradient(1000px 680px at 84% -12%, rgba(57, 197, 187, 0.13), transparent 62%),
+    radial-gradient(820px 620px at -8% 108%, rgba(217, 58, 114, 0.05), transparent 62%),
+    linear-gradient(rgba(15, 111, 106, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 106, 0.05) 1px, transparent 1px);
+  background-size: auto, auto, 42px 42px, 42px 42px;
+  background-attachment: fixed;
+  color: var(--ink);
+}
+
+body::before {
+  display: none;
+}
+
+.page-title {
+  color: var(--ink);
+  text-shadow: none;
+}
+
+.kicker {
+  color: var(--muted);
+}
+
+.kicker .idx {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  box-shadow: none;
+}
+
+.kicker--plain .idx {
+  border-color: var(--rule-strong);
+  background: #fff;
+  color: var(--muted);
+}
+
+.btn {
+  --btn-bg: #ffffff;
+  --btn-border: var(--rule-strong);
+  --btn-ink: var(--ink-soft);
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  box-shadow: 0 1px 2px rgba(10, 86, 82, 0.04);
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.btn--primary {
+  --btn-bg: linear-gradient(100deg, var(--accent), #5be0d4);
+  --btn-border: var(--accent);
+  --btn-ink: #03211f;
+  box-shadow: 0 8px 20px rgba(26, 167, 157, 0.22);
+}
+
+.btn--primary:hover:not(:disabled) {
+  background: linear-gradient(100deg, #0d8f87, #45d3c7);
+  border-color: var(--accent-deep);
+  color: #03211f;
+  box-shadow: 0 10px 24px rgba(26, 167, 157, 0.28);
+}
+
+.btn--ink {
+  --btn-bg: var(--ink);
+  --btn-border: var(--ink);
+  --btn-ink: #fff;
+}
+
+.btn--quiet {
+  background: transparent;
+  color: var(--accent-deep);
+}
+
+.icon-btn:hover {
+  color: var(--accent-deep);
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+}
+
+.input,
+.textarea,
+.select {
+  border: 1px solid var(--rule-strong);
+  background: #ffffff;
+  color: var(--ink);
+  caret-color: var(--accent);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--faint);
+}
+
+.input:hover,
+.textarea:hover,
+.select:hover {
+  border-color: var(--accent);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: var(--accent);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(26, 167, 157, 0.12);
+}
+
+.input.is-invalid,
+.textarea.is-invalid {
+  border-color: var(--danger);
+  background: #fffafb;
+}
+
+.cell-input {
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  color: var(--ink);
+}
+
+.cell-input:hover {
+  border-color: var(--rule-strong);
+  background: var(--pink-soft);
+}
+
+.cell-input:focus {
+  border-color: var(--accent);
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(26, 167, 157, 0.1);
+}
+
+.cell-select {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--ink);
+}
+
+.data-table th {
+  border-bottom: 1px solid var(--rule);
+  background: #eefaf8;
+  color: var(--muted);
+}
+
+.data-table td {
+  border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink-soft);
+}
+
+.data-table tbody tr:hover {
+  background: #f7fdfc;
+}
+
+.data-table .cell-strong {
+  color: var(--ink);
+}
+
+.mark {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+  color: var(--muted);
+}
+
+.mark--ready {
+  border-color: rgba(43, 141, 109, 0.28);
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.mark--progress {
+  border-color: rgba(168, 117, 32, 0.25);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.mark--danger {
+  border-color: rgba(194, 62, 82, 0.25);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.mark--muted {
+  background: var(--paper-2);
+  color: var(--muted);
+}
+
+.edit-card {
+  border: 1px solid var(--rule-strong);
+  background: linear-gradient(145deg, #f2fcf9, #ffffff);
+}
+
+.edit-index {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.edit-name {
+  background: transparent;
+  color: var(--ink);
+}
+
+.edit-amount {
+  color: var(--accent-deep);
+}
+
+.edit-field > span {
+  color: var(--muted);
+}
+
+.edit-field .cell-input,
+.edit-field .cell-textarea {
+  background: #ffffff;
+}
+
+.paper-card {
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  box-shadow: var(--shadow-soft);
+}
+
+.empty-block {
+  border: 1px dashed var(--rule-strong);
+  background: #ffffff;
+}
+
+.skeleton-line {
+  background: linear-gradient(90deg, #eef8f6 0%, #ffffff 45%, #eef8f6 90%);
+  background-size: 220% 100%;
+}
+
+* {
+  scrollbar-color: rgba(15, 111, 106, 0.3) transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(15, 111, 106, 0.28);
+}
+
+::selection {
+  background: rgba(26, 167, 157, 0.22);
+  color: var(--ink);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

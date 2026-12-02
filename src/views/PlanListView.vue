@@ -1171,4 +1171,139 @@ onMounted(() => void load());
     width: 116px;
   }
 }
+/* ==================== 初音未来 · 白色舞台 ==================== */
+.page-head {
+  border-bottom: 1px solid var(--rule);
+}
+
+.page-sub {
+  color: var(--muted);
+}
+
+.toolbar-note {
+  color: var(--faint);
+}
+
+.search-input {
+  border: 1px solid var(--rule-strong);
+  background: #ffffff;
+  color: var(--ink);
+}
+
+.search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(26, 167, 157, 0.1);
+}
+
+.search-icon {
+  color: var(--accent-deep);
+}
+
+.search-clear {
+  border-color: var(--rule);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.search-clear:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.plan-card {
+  border: 1px solid var(--rule);
+  background:
+    linear-gradient(100deg, rgba(57, 197, 187, 0.05), transparent 38%),
+    #ffffff;
+  box-shadow: 0 6px 18px rgba(10, 86, 82, 0.05);
+}
+
+.plan-card:hover {
+  border-color: var(--rule-strong);
+  background:
+    linear-gradient(100deg, rgba(57, 197, 187, 0.1), transparent 46%),
+    #ffffff;
+  box-shadow: 0 14px 30px rgba(10, 86, 82, 0.1);
+}
+
+.plan-card:hover::before {
+  background: var(--accent);
+  box-shadow: none;
+}
+
+.plan-index {
+  border-color: var(--rule-strong);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.plan-title {
+  color: var(--ink);
+}
+
+.plan-card:hover .plan-title {
+  color: var(--accent-deep);
+}
+
+.plan-sub {
+  color: var(--faint);
+}
+
+.chip {
+  border-color: var(--rule);
+  background: var(--pink-soft);
+  color: var(--muted);
+}
+
+.chip--type {
+  border-color: rgba(26, 167, 157, 0.3);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.chip--money {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--ink-soft);
+}
+
+.plan-arrow {
+  border-color: var(--rule);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+.plan-card:hover .plan-arrow {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.state-block {
+  border-color: var(--rule-strong);
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(10, 86, 82, 0.07);
+}
+
+.state-mascot {
+  filter: drop-shadow(0 12px 20px rgba(10, 86, 82, 0.12));
+}
+
+.state-mark {
+  color: var(--accent);
+  filter: none;
+}
+
+.state-kicker {
+  color: var(--accent-deep);
+}
+
+.state-title {
+  color: var(--ink);
+}
+
+.state-text {
+  color: var(--muted);
+}
 </style>
